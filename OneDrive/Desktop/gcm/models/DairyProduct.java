@@ -1,5 +1,4 @@
 package models;
-
 public class DairyProduct extends GroceryItem{
 	private double  fatContent;
 
